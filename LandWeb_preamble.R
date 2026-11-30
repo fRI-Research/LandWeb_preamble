@@ -19,7 +19,7 @@ defineModule(
       )
     ),
     childModules = character(0),
-    version = list(LandWeb_preamble = "1.0.17"),
+    version = list(LandWeb_preamble = "1.0.18"),
     timeframe = as.POSIXlt(c(NA, NA)),
     timeunit = "year",
     citation = list("citation.bib"),
@@ -33,6 +33,7 @@ defineModule(
       "googledrive",
       "httr",
       "nngeo",
+      "ragg",
       "RColorBrewer",
       "RCurl",
       "scales",
@@ -551,7 +552,7 @@ InitMaps <- function(sim) {
     geom_sf(data = sim$studyArea, fill = "violet", alpha = 0.3) +
     geom_sf(data = sim$studyAreaReporting, fill = "darkblue", alpha = 0.3)
 
-  ggsave(f_gg_studyAreas, gg_studyAreas)
+  ggsave(f_gg_studyAreas, gg_studyAreas, device = ragg::agg_png)
   sim <- registerOutputs(f_gg_studyAreas)
 
   ## LCC / rasterToMatch -------------------------------------------------------------------------
