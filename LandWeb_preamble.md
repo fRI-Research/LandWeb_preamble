@@ -1,7 +1,7 @@
 ---
 title: "LandWeb_preamble Manual"
-subtitle: "v.1.0.17"
-date: "Last updated: 2026-11-25"
+subtitle: "v.1.0.18"
+date: "Last updated: 2026-12-01"
 output:
   bookdown::html_document2:
     toc: true
