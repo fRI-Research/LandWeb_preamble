@@ -2,6 +2,7 @@ Known issues: <https://github.com/fRI-Research/LandWeb_preamble/issues>
 
 # LandWeb_preamble (development version)
 
+* The inputs, parameters and outputs tables of `LandWeb_preamble.Rmd` are drawn with `SpaDES.docs::moduleTable()` (SpaDES.docs 0.6.5.9000 or later). In a PDF they continue across pages with their header repeated, in place of a single float that was cut off at the bottom of the page or, when long enough, stopped LaTeX.
 * The study-area figure (`studyAreas.png`) is written with `ragg::agg_png()`, named explicitly (1.0.18). `ggsave()` already used `ragg` whenever it was installed, since ggplot2 prefers it over the slower cairo or Xlib `png()` device; naming it means a missing `ragg` now fails instead of quietly falling back. Adds `ragg` to `reqdPkgs`.
 * Removed the parameters `forceResprout` and `dispersalType` (1.0.17). Nothing has read them since September 2025, when the v2 resprouting and seed-dispersal settings they chose were removed, so setting them changed nothing. A project that still passes them should drop them.
 * `reqdPkgs` no longer lists the map package, which the module never called (1.0.16).

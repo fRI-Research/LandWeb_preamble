@@ -73,8 +73,7 @@ Provide a summary of user-visible parameters.
 
 ```{r moduleParams-LandWeb_preamble, echo = FALSE, eval = TRUE}
 SpaDES.core::moduleParams("LandWeb_preamble", "..") |>
-  knitr::kable() |>
-  kableExtra::kable_styling(latex_options = "scale_down", full_width = FALSE)
+  SpaDES.docs::moduleTable()
 ```
 
 ## Data dependencies
@@ -85,8 +84,7 @@ Description of the module inputs.
 
 ```{r moduleInputs-LandWeb_preamble, echo = FALSE, eval = TRUE}
 SpaDES.core::moduleInputs("LandWeb_preamble", "..") |>
-  knitr::kable() |>
-  kableExtra::kable_styling(latex_options = "scale_down", full_width = FALSE)
+  SpaDES.docs::moduleTable()
 ```
 
 ### Output data
@@ -95,8 +93,7 @@ Description of the module outputs.
 
 ```{r moduleOutputs-LandWeb_preamble, echo = FALSE, eval = TRUE}
 SpaDES.core::moduleOutputs("LandWeb_preamble", "..") |>
-  knitr::kable() |>
-  kableExtra::kable_styling(latex_options = "scale_down", full_width = FALSE)
+  SpaDES.docs::moduleTable()
 ```
 
 ## Links to other modules
