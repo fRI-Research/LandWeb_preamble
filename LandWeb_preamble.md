@@ -1,7 +1,7 @@
 ---
 title: "LandWeb_preamble Manual"
 subtitle: "v.1.0.18"
-date: "Last updated: 2026-12-01"
+date: "Last updated: 2026-12-05"
 output:
   bookdown::html_document2:
     toc: true
@@ -190,7 +190,7 @@ init event, step 3 of 3
 
 Provide a summary of user-visible parameters.
 
-<table class="table" style="width: auto !important; margin-left: auto; margin-right: auto;">
+<table class="table" style="margin-left: auto; margin-right: auto;">
  <thead>
   <tr>
    <th style="text-align:left;"> paramName </th>
@@ -419,7 +419,7 @@ Provide a summary of user-visible parameters.
 
 Description of the module inputs.
 
-<table class="table" style="width: auto !important; margin-left: auto; margin-right: auto;">
+<table class="table" style="margin-left: auto; margin-right: auto;">
  <thead>
   <tr>
    <th style="text-align:left;"> objectName </th>
@@ -430,10 +430,7 @@ Description of the module inputs.
  </thead>
 <tbody>
   <tr>
-   <td style="text-align:left;"> character(0) </td>
-   <td style="text-align:left;"> c(":----------", ":-----------", ":----", ":---------") </td>
-   <td style="text-align:left;"> character(0) </td>
-   <td style="text-align:left;"> c(":----------", ":-----------", ":----", ":---------") </td>
+
   </tr>
 </tbody>
 </table>
@@ -442,7 +439,7 @@ Description of the module inputs.
 
 Description of the module outputs.
 
-<table class="table" style="width: auto !important; margin-left: auto; margin-right: auto;">
+<table class="table" style="margin-left: auto; margin-right: auto;">
  <thead>
   <tr>
    <th style="text-align:left;"> objectName </th>
