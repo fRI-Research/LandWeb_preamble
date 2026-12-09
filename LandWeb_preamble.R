@@ -13,7 +13,7 @@ defineModule(sim, list(
   timeunit = "year",
   citation = list("citation.bib"),
   documentation = list("README.md", "LandWeb_preamble.Rmd"),
-  reqdPkgs = list("achubaty/amc@development",
+  reqdPkgs = list("quickPlot", "achubaty/amc@development",
                   "crayon", "curl", "dplyr", "fasterize", "geodata", "ggplot2", "httr",
                   "PredictiveEcology/LandR@development (>= 1.1.0.9015)",
                   "PredictiveEcology/LandWebUtils@development (>= 0.1.5.9000)",
